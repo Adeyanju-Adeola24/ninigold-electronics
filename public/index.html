@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nini Gold Electronics — Phones, Laptops, TVs &amp; More</title>
+<meta name="description" content="Nini Gold Electronics — genuine phones, laptops, TVs, audio, gaming & accessories at great prices. Order online or call Nini Gold today." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a href="tel:+2348000000000" class="call-float" aria-label="Call Nini Gold Electronics">
+  <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.24 1.02l-2.2 2.2z"/></svg>
+</a>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top"><span class="brand-mark">NG</span><span class="brand-text">NINI<span class="accent">GOLD</span><small>ELECTRONICS</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#why">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#shop" class="nav-cta">Order Now</a>
+    </nav>
+    <div class="nav-cart" id="navCart">
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7.17 14.75l-.03-.12.9-1.63h7.9c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20.36 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7l.17-.25z"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Shopping Cart Drawer -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-head"><h3>Your Cart</h3><button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">₦0</strong></div>
+    <button class="btn btn-gold btn-block" id="checkoutBtn">Checkout</button>
+    <p class="form-note" id="cartNote"></p>
+  </div>
+</aside>
+
+<!-- Checkout Modal -->
+<div class="modal-overlay" id="checkoutOverlay"></div>
+<div class="modal" id="checkoutModal">
+  <div class="cart-head"><h3>Checkout</h3><button class="cart-close" id="checkoutClose" aria-label="Close">&times;</button></div>
+  <p class="form-sub">Enter your details to place your order. We'll confirm by phone/WhatsApp.</p>
+  <form id="checkoutForm">
+    <label>Full Name<input type="text" name="name" placeholder="Your name" required /></label>
+    <label>Phone Number<input type="tel" name="phone" placeholder="+234..." required /></label>
+    <label>Email (optional)<input type="email" name="email" placeholder="you@email.com" /></label>
+    <label>Delivery Address<input type="text" name="address" placeholder="Street, area" required /></label>
+    <label>City / State<input type="text" name="city" placeholder="e.g. Abuja, FCT" required /></label>
+    <button type="submit" class="btn btn-gold btn-block">Place Order</button>
+    <p class="form-note" id="checkoutNote"></p>
+  </form>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="hero-eyebrow">Genuine Electronics &bull; Great Prices</p>
+    <h1>Gadgets You Love.<br /><span class="grad">Prices You'll Gold-Approved.</span></h1>
+    <p class="hero-sub">From the latest phones &amp; laptops to TVs, audio and gaming — Nini Gold delivers genuine, brand-new electronics with honest pricing and fast delivery.</p>
+    <div class="hero-actions">
+      <a href="#shop" class="btn btn-gold">Shop Now</a>
+      <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp Us</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>100%</strong><small>Genuine Products</small></div>
+      <div class="stat"><strong>14+</strong><small>Product Categories</small></div>
+      <div class="stat"><strong>1–3 days</strong><small>Fast Delivery</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>Phones</span><span>&bull;</span><span>Laptops</span><span>&bull;</span><span>TVs</span><span>&bull;</span>
+    <span>Audio</span><span>&bull;</span><span>Gaming</span><span>&bull;</span><span>Tablets</span><span>&bull;</span>
+    <span>Accessories</span><span>&bull;</span><span>Genuine &amp; Brand New</span><span>&bull;</span><span>Fast Delivery</span><span>&bull;</span>
+  </div>
+</div>
+
+<section class="section" id="shop">
+  <div class="container">
+    <div class="sec-head">
+      <p class="sec-tag">Our Store</p>
+      <h2>Shop Electronics</h2>
+      <p class="sec-sub">Brand-new, genuine products — fully covered and delivered to your door.</p>
+    </div>
+    <div class="shop-bar">
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="search" placeholder="Search products..." />
+      </div>
+    </div>
+    <div class="grid" id="productGrid">
+      <div class="loading">Loading products...</div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="why">
+  <div class="container">
+    <div class="sec-head"><p class="sec-tag">Why Choose Us</p><h2>The Nini Gold Difference</h2></div>
+    <div class="feature-grid">
+      <div class="feature"><div class="feat-icon">✅</div><h3>100% Genuine</h3><p>Brand-new, authentic products — no fakes, no refurbished surprises.</p></div>
+      <div class="feature"><div class="feat-icon">💰</div><h3>Honest Pricing</h3><p>Fair, transparent prices with regular deals and discounts.</p></div>
+      <div class="feature"><div class="feat-icon">🚚</div><h3>Fast Delivery</h3><p>Nationwide delivery with secure, trackable shipping.</p></div>
+      <div class="feature"><div class="feat-icon">🛡️</div><h3>Warranty Covered</h3><p>Official manufacturer warranty on all major electronics.</p></div>
+      <div class="feature"><div class="feat-icon">🤝</div><h3>Trusted Seller</h3><p>Proudly serving customers with friendly, reliable service.</p></div>
+      <div class="feature"><div class="feat-icon">📞</div><h3>Great Support</h3><p>Quick responses on WhatsApp, phone and in-store.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="sec-head"><p class="sec-tag">Customer Reviews</p><h2>What People Say</h2><p class="sec-sub">Rated <strong>4.8 / 5</strong> from hundreds of happy customers.</p></div>
+    <div class="review-grid">
+      <div class="review"><div class="stars">★★★★★</div><p>"Bought my iPhone here — 100% genuine with warranty. Nini Gold is the real deal."</p><div class="reviewer"><span>E</span>Verified Buyer</div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Got my MacBook delivered in 2 days. Great price, fast service. Highly recommended."</p><div class="reviewer"><span>O</span>Verified Buyer</div></div>
+      <div class="review"><div class="stars">★★★★★</div><p>"Honest pricing and friendly staff. Bought a TV and earbuds. Very satisfied."</p><div class="reviewer"><span>A</span>Verified Buyer</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <p class="sec-tag">Get In Touch</p>
+      <h2>Contact Nini Gold</h2>
+      <p>Order online, call or message us — we'll help you find the perfect gadget.</p>
+      <div class="c-item"><span class="c-icon">📍</span><div><strong>Location</strong><p>Serving customers nationwide<br />with fast delivery to your door</p></div></div>
+      <div class="c-item"><span class="c-icon">📞</span><div><strong>Phone / WhatsApp</strong><p><a href="tel:+2348000000000">+234 800 000 0000</a></p></div></div>
+      <div class="c-item"><span class="c-icon">✉️</span><div><strong>Email</strong><p><a href="mailto:hello@ninigold.com">hello@ninigold.com</a></p></div></div>
+      <div class="c-item"><span class="c-icon">🕗</span><div><strong>Opening Hours</strong><p>Mon &ndash; Sat: 8:00am &ndash; 7:00pm</p></div></div>
+    </div>
+    <div class="contact-form">
+      <form id="inquiryForm">
+        <h3>Send an Inquiry</h3>
+        <p class="form-sub">Tell us what you're looking for and we'll reply fast.</p>
+        <label>Full Name<input type="text" name="name" placeholder="Your name" required /></label>
+        <label>Phone Number<input type="tel" name="phone" placeholder="+234..." required /></label>
+        <label>Email (optional)<input type="email" name="email" placeholder="you@email.com" /></label>
+        <label>Message<textarea name="message" rows="3" placeholder="e.g. Looking for an iPhone 15 Pro Max 256GB..."></textarea></label>
+        <button type="submit" class="btn btn-gold btn-block">Send Inquiry</button>
+        <p class="form-note" id="inquiryNote"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a class="brand" href="#top"><span class="brand-mark">NG</span><span class="brand-text">NINI<span class="accent">GOLD</span><small>ELECTRONICS</small></span></a><p>Genuine electronics at honest prices — phones, laptops, TVs, audio, gaming &amp; accessories.</p></div>
+    <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#shop">Shop</a><a href="#why">Why Us</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+    <div><h4>Contact</h4><a href="tel:+2348000000000">+234 800 000 0000</a><a href="https://wa.me/2348000000000" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:hello@ninigold.com">hello@ninigold.com</a></div>
+  </div>
+  <div class="footer-bottom container"><p>&copy; <span id="year"></span> Nini Gold Electronics. All rights reserved. Photos are illustrative placeholders.</p></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

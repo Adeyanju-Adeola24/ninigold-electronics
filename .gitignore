@@ -1,0 +1,6 @@
+node_modules/
+ninigold.db
+ninigold.db-journal
+ninigold.db-wal
+ninigold.db-shm
+*.log
