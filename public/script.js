@@ -187,7 +187,7 @@ $('#checkoutForm').addEventListener('submit', (e) => {
   }).filter(Boolean);
   const total = cart.reduce((s, c) => { const p = products.find((x) => x.id === c.id); return s + (p ? p.price * c.qty : 0); }, 0);
   const msg = `Hi Nini Gold! I'd like to order:%0A${encodeURIComponent(lines.join('\n'))}%0A%0ATotal: ${encodeURIComponent(naira(total))}%0AName: ${encodeURIComponent(data.name || '')}%0APhone: ${encodeURIComponent(data.phone || '')}%0AAddress: ${encodeURIComponent(data.address || '')}, ${encodeURIComponent(data.city || '')}`;
-  window.open('https://wa.me/2348000000000?text=' + msg, '_blank');
+  window.open('https://wa.me/2347065654092?text=' + msg, '_blank');
 
   note.textContent = '✅ Opening WhatsApp to confirm your order...';
   note.style.color = 'var(--green)';
@@ -204,7 +204,7 @@ $('#inquiryForm').addEventListener('submit', (e) => {
   const note = $('#inquiryNote');
   note.className = 'form-note';
   const msg = `Hi Nini Gold! Inquiry from website:%0AName: ${encodeURIComponent(data.name || '')}%0APhone: ${encodeURIComponent(data.phone || '')}%0AEmail: ${encodeURIComponent(data.email || '')}%0AMessage: ${encodeURIComponent(data.message || '')}`;
-  window.open('https://wa.me/2348000000000?text=' + msg, '_blank');
+  window.open('https://wa.me/2347065654092?text=' + msg, '_blank');
   note.textContent = '✅ Opening WhatsApp with your inquiry...';
   note.style.color = 'var(--green)';
   f.reset();
