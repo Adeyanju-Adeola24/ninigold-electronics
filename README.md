@@ -14,16 +14,10 @@ A full-stack electronics store for **Nini Gold** (phones, laptops, TVs, audio, g
 - Inquiry / contact form
 - Responsive dark "gold" design with floating call button
 
-## Run it
-
-```bash
-npm install
-npm start
-```
-
-Then open **http://localhost:4000**
-
-> Requires Node v22.5+ (uses the built-in `node:sqlite` module; tested on Node 24).
+1. **Static frontend (hosted) — LIVE on GitHub Pages:**
+   `https://adeyanju-adeola24.github.io/ninigold-electronics/`
+   (repo: `Adeyanju-Adeola24/ninigold-electronics`). The frontend loads products from `public/products.json` and order/inquiry forms hand off to WhatsApp — no backend needed. Push to `main` auto-redeploys via `.github/workflows/pages.yml`.
+2. **Full-stack (local):** `npm install && npm start` → http://localhost:4000 (uses the SQLite backend with real order storage).
 
 ## API endpoints
 | Method | Path | Description |
